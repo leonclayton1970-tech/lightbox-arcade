@@ -1,0 +1,170 @@
+HULLDOWN. Image prompts for the tank skins, written 26 Dec 2026.
+A tank game on a faceted flat-shaded landscape, seen from behind the tank. Each tank is a shape of flat faces built by
+the game, and every face wears part of one of these flat views. The game cuts each view out of the sheet on a strict
+grid and lays it on the matching face, so every view must be flat, square-on and evenly lit. A new chat cannot see
+earlier pictures, so each prompt carries the whole style in words.
+
+=== PROMPT 1: Medium tank, eight flat views ===
+Save as: hd_tank.png
+
+Create one texture sheet for an original arcade tank game. The game builds a 3D tank out of flat faces and lays each
+of these pictures on the matching face, the way a paper model is wrapped. So every picture must be a perfectly flat,
+square-on view with no perspective at all, like a painted engineering elevation.
+
+The vehicle: a made-up medium tank of no country and no year. A long low hull with a sloped front plate. Five large
+dished road wheels a side, a toothed drive sprocket at the rear and an idler wheel at the front, wide steel tracks,
+and flat mudguards running the full length above the tracks. A rear engine deck with two slatted grilles. A broad low
+turret with sloped, faceted sides, a thick curved gun mantlet at its front and a stowage bustle at its back. On the
+turret roof a round commander's cupola with a ring of vision slits and one flat rectangular hatch. A long gun barrel
+with a slotted muzzle brake. On the hull side a stowage box, a shovel and a coiled tow cable. Two round headlamps and
+two tow hooks on the front plate. Twin exhaust pipes and one small tail lamp at the rear. It is a made-up design: do
+not copy any real tank or any tank from an existing game or film. No markings at all: no insignia, stars, crosses,
+flags, numbers or letters anywhere.
+
+Style: a hand-painted game texture with crisp dark panel lines, rivets, weld seams, bolt heads and hatches clearly
+drawn. Bare pale warm grey steel, about the lightness of primer paint, because the game tints it to each side's
+colour. Darker grey in the recesses, the tracks and tyres dark gunmetal. Light weathering: chipped edges, a few rust
+streaks, dust low down. The headlamps pale amber and the tail lamp dull red. Light every view evenly from the front
+with no cast shadows, no highlights that suggest a direction of light, and no ground shadow.
+
+Layout rules, these matter most:
+- Image exactly 1536 x 1024. A strict grid of 2 columns by 4 rows. Every cell is 768 wide by 256 tall.
+- One view per cell, centred in its cell, except the one cell that is said to hold two. Nothing may cross a cell
+  edge. Leave at least 10 pixels of plain magenta between a view and every edge of its cell.
+- Every view is a flat orthographic view: square-on, no perspective, no three-quarter angle, no foreshortening.
+- The same tank in every cell, with the same details in the same places from view to view.
+- Background flat pure magenta #FF00FF everywhere outside the tank, including between the wheels and the hull and
+  through any gap you could see daylight through. No shading, gradient, ground, shadow, glow, grid lines, borders,
+  dimension lines, arrows, labels, numbers or text.
+
+The eight cells, left to right, top to bottom:
+Row 1, left: the HULL seen from its LEFT SIDE, with NO turret and no gun. Nose pointing to the right. It shows the
+  whole side: track, five road wheels, sprocket, idler, mudguard, hull side plate with the stowage box, shovel and
+  tow cable. About 720 pixels long and 180 tall.
+Row 1, right: the HULL seen from straight ABOVE, with NO turret and no gun. Nose pointing to the right. It shows the
+  sloped front plate, the driver's hatch, a plain round turret ring where the turret would sit, the engine deck with
+  its two grilles, and both mudguards along the top and bottom edges. About 480 pixels long and 240 tall.
+Row 2, left: the HULL seen from straight in FRONT, with NO turret. The front plate with headlamps and tow hooks,
+  and the fronts of both tracks showing their tread. About 500 pixels wide and 230 tall.
+Row 2, right: the HULL seen from straight BEHIND, with NO turret. The rear plate with twin exhausts and tail lamp,
+  and the backs of both tracks showing their tread. About 500 pixels wide and 230 tall.
+Row 3, left: the TURRET alone seen from its LEFT SIDE, with NO gun barrel, only the mantlet at its front. Front
+  pointing to the right. About 620 pixels long and 200 tall.
+Row 3, right: the TURRET alone seen from straight ABOVE, with NO gun barrel. Front pointing to the right. The
+  cupola, the hatch and the mantlet. About 320 pixels long and 240 tall.
+Row 4, left: this cell holds TWO views side by side with at least 40 pixels of magenta between them. In its left
+  half, the TURRET alone seen from straight in FRONT: the mantlet with the round hole where the gun fits, no barrel.
+  In its right half, the TURRET alone seen from straight BEHIND: the stowage bustle. Each about 320 wide and 130 tall.
+Row 4, right: the GUN BARREL alone, seen from the side, lying exactly level. Muzzle brake at the right end, the
+  thick breech end at the left. About 720 pixels long and 60 tall.
+
+=== PROMPT 2: Ground, six tiles that repeat ===
+Save as: hd_ground.png
+
+Create one texture sheet of ground for the same original arcade tank game as the tank sheet above, in the same
+hand-painted style: painted detail, crisp but not cartoonish, the same muted palette, lit evenly with no direction
+of light and no cast shadows. The game lays each tile flat on the ground, repeated side by side over a whole
+landscape, and the player looks down on it from behind a tank. So every tile is seen from straight above, with no
+perspective and no horizon, and every tile must repeat: its left edge must join its right edge and its top edge
+must join its bottom edge with no visible seam. Keep each tile even all over, with no single large feature that
+would show up as a pattern when the tile is repeated. Scale: one tile is about four metres across.
+
+Layout rules, these matter most:
+- Image exactly 1536 x 1024. A strict grid of 3 columns by 2 rows. Every cell is 512 by 512.
+- Each tile fills its cell completely, edge to edge. No gaps, borders, frames, grid lines, labels, numbers or text.
+- No objects standing on the ground: no trees, bushes, rocks taller than a pebble, vehicles, buildings or shadows.
+
+The six tiles, left to right, top to bottom:
+Row 1, left: MEADOW. Short rough grass, mid green with some olive and straw tufts.
+Row 1, middle: DRY GRASS. Parched yellow-brown grass with thin patches of bare earth showing through.
+Row 1, right: BARE EARTH. Dry brown soil with small stones and cracks.
+Row 2, left: MUD. Dark wet churned mud with a few shallow puddles. No track marks.
+Row 2, middle: COBBLES. A village yard of worn grey-brown cobblestones with dirt between them.
+Row 2, right: SCREE. Grey broken rock and gravel with a little moss.
+
+=== PROMPT 3: Buildings, six flat walls and roofs ===
+Save as: hd_build.png
+
+Create one texture sheet of building parts for the same original arcade tank game, in the same hand-painted style
+as the tank sheet above: crisp dark outlines, painted detail, muted colours, lit evenly from the front with no cast
+shadows. The game builds each building as a simple box with a pitched roof and lays these pictures on its flat
+faces, the way a paper model is wrapped. So every picture is a perfectly flat, square-on view with no perspective.
+The buildings are a made-up farm in open country that has seen fighting: weathered, a few shell scars and patched
+holes, some shutters hanging, but still standing. No people, no vehicles, no signs, no letters or numbers.
+
+Layout rules, these matter most:
+- Image exactly 1536 x 1024. A strict grid of 3 columns by 2 rows. Every cell is 512 by 512.
+- One picture per cell, centred, with at least 12 pixels of plain magenta between it and every edge of its cell.
+  Nothing may cross a cell edge.
+- Every picture is flat and square-on: no perspective, no three-quarter angle, no ground, no sky, no shadow.
+- Background flat pure magenta #FF00FF everywhere outside the picture, with no shading, gradient, grid lines,
+  borders, labels, numbers or text.
+
+The six cells, left to right, top to bottom:
+Row 1, left: FARMHOUSE LONG WALL. A plain rectangle about 480 wide and 300 tall. Rough stone below, cracked pale
+  plaster above, a wooden door in the middle, two shuttered windows either side of it.
+Row 1, middle: FARMHOUSE END WALL. The gable end: a rectangle about 300 wide and 300 tall with a pointed triangle
+  on top, about 460 tall in all. The same stone and plaster, one small window high up.
+Row 1, right: TILED ROOF. A plain rectangle about 480 wide and 300 tall, one slope of a roof seen square-on:
+  rows of weathered red-brown clay tiles, a few missing, the ridge along the top edge.
+Row 2, left: BARN LONG WALL. A plain rectangle about 480 wide and 280 tall. Dark weathered vertical boards on a
+  low stone footing, a big double door in the middle.
+Row 2, middle: BARN END WALL. The gable end: a rectangle about 320 wide and 280 tall with a pointed triangle on
+  top, about 440 tall in all. The same boards, a small hayloft door high up.
+Row 2, right: DRY STONE WALL. One straight length of low field wall seen from the side, a plain rectangle about
+  480 wide and 150 tall, grey fitted stones with a rough top course.
+
+=== PROMPT 4: Things that stand on the land, eight cut-outs ===
+Save as: hd_things.png
+
+Create one sprite sheet of things that stand on the land for the same original arcade tank game, in the same
+hand-painted style as the tank sheet above: crisp dark outlines, painted detail, muted colours, lit softly from
+above with no cast shadow on the ground. The game stands each picture upright on the landscape, always facing the
+player, so each thing is seen from the side at ground level, straight-on.
+
+Layout rules, these matter most:
+- Image exactly 1536 x 1024. A strict grid of 4 columns by 2 rows. Every cell is 384 wide by 512 tall.
+- One thing per cell, centred left to right. Nothing may cross a cell edge. Leave at least 12 pixels of plain
+  magenta between the thing and every edge of its cell.
+- Each thing stands on the same baseline, 24 pixels above the bottom edge of its cell.
+- Background flat pure magenta #FF00FF everywhere, including through the gaps between branches. No shading,
+  gradient, ground, grass tuft at the foot, shadow, glow, grid lines, borders, labels, numbers or text.
+
+The eight cells, left to right, top to bottom:
+Row 1: a broad OAK tree in full leaf, about 470 tall. A tall dark PINE, about 470 tall. A DEAD TREE, bare and
+  splintered by shellfire, about 420 tall. A dense HEDGE clump, about 330 wide and 200 tall.
+Row 2: one large grey BOULDER, about 300 wide and 220 tall. A pile of three smaller ROCKS, about 280 wide and
+  130 tall. A round HAYSTACK, about 300 wide and 260 tall. A steel TANK TRAP made of three crossed girders,
+  rusty, about 240 wide and 220 tall.
+
+=== PROMPT 5: Smoke, dust, fire and a blast, sixteen frames ===
+Save as: hd_fx.png
+
+Create one sprite sheet of smoke, dust, fire and an explosion for the same original arcade tank game, in the same
+hand-painted style as the sheets above: painted, muted colours, each cloud or flame a solid painted shape with a
+crisp dark outline round it. The game stands each picture upright on the landscape facing the player and cuts it
+out along its outline, so every shape must be fully opaque with a hard edge: no soft transparent edges, no haze
+fading into the background, no glow round it.
+
+Layout rules, these matter most:
+- Image exactly 1024 x 1024. A strict grid of 4 columns by 4 rows. Every cell is 256 wide by 256 tall.
+- One picture per cell, centred left to right. Nothing may cross a cell edge. Leave at least 10 pixels of plain
+  magenta between the picture and every edge of its cell.
+- Background flat pure magenta #FF00FF everywhere, including through any gaps inside a cloud. No shading,
+  gradient, ground, shadow, glow, grid lines, borders, labels, numbers or text.
+- Each row is one thing at four moments, left to right, drawn so the four read as one animation.
+
+The sixteen cells, left to right, top to bottom:
+Row 1, SMOKE from a smoke shell, pale grey and white, centred in the cell top to bottom: a small tight puff about
+  90 across. A billowing cloud about 150 across. A large round billowing cloud about 220 across. The same large
+  cloud thinning and ragged, with two or three holes of magenta through it, about 225 across.
+Row 2, DUST where a shell strikes earth, brown and tan, each standing on a baseline 14 pixels above the bottom of
+  its cell: a low spray of earth clods and dust about 130 wide and 80 tall. A tall fountain of earth and dust
+  about 150 wide and 200 tall. A spreading dust cloud about 210 wide and 170 tall. Thin pale drifting dust,
+  ragged, about 215 wide and 120 tall.
+Row 3, FIRE on a burning vehicle, four frames of one flickering fire to loop, each about 150 wide and 215 tall,
+  standing on the same baseline 14 pixels above the bottom of its cell: orange and yellow flames with dark smoke
+  curling from their tips, the flames leaning a little differently in each frame.
+Row 4, a BLAST, centred in the cell top to bottom: a white and yellow flash with short spikes, about 120 across.
+  An orange and yellow fireball about 190 across. The fireball turning to dark smoke with orange showing inside,
+  about 225 across. A dark rolling ball of smoke, about 225 across.

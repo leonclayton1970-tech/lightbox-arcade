@@ -1,0 +1,278 @@
+THRASHOLD. Image prompts for the first art, written 26 Dec 2026.
+A first-person arcade game of flat-shaded halls. The halls are plain flat tones made by the game. Everything that
+stands in them is a picture cut from these sheets and shown upright, facing the player. Three sheets for the first
+floor: the husk, the weapon, and the things. Each is 1536 x 1024 landscape on flat pure magenta, to be cut on a
+strict grid. A new chat cannot see the earlier pictures, so each prompt carries the whole style in words.
+
+=== PROMPT 1: The husk, an empty suit of armour ===
+Save as: th_husk.png
+
+Create one sprite sheet for an original first-person arcade game set in a buried iron foundry. The game shows each
+cell as a flat picture standing upright in a 3D hall, always seen from the front, so every cell must show the same
+figure at the same size from the same straight-on front view.
+
+The figure: a HUSK, an empty suit of heavy plate armour that walks by itself. Nobody is inside it. Broad shoulders,
+a barrel chest, thick arms ending in iron gauntlets, short heavy legs, a flat-topped bucket helm with one narrow
+horizontal visor slit. Inside the visor slit and through the gaps at the joints there is a hot orange-yellow glow,
+like molten metal, and nothing else. No face, no eyes, no skin, no flesh, no blood. It carries no weapon; it strikes
+with its right gauntlet. It is a made-up design: do not copy any armour or character from an existing game, film or
+comic.
+
+Layout rules, these matter most:
+- Image exactly 1536 x 1024. A strict grid of 6 columns by 2 rows. Every cell is 256 wide by 512 tall.
+- One figure per cell, centred left to right. Nothing may cross a cell edge. Leave at least 12 pixels of plain
+  magenta between the figure and every edge of its cell.
+- The same figure in every cell: same size, same armour, same colours. Standing height about 440 pixels.
+- The soles of the feet rest on the same baseline in every cell, 24 pixels above the bottom edge of the cell.
+- Straight-on front view in every cell, as if it is walking directly towards the camera. No side views, no
+  three-quarter views, no turning.
+- Background flat pure magenta #FF00FF everywhere, with no shading, gradient, floor, shadow, glow halo, grid lines,
+  borders, labels, numbers or text.
+
+The twelve cells, in reading order:
+Row 1, column 1: walking, left foot forward.
+Row 1, column 2: walking, feet passing, body at its highest.
+Row 1, column 3: walking, right foot forward.
+Row 1, column 4: walking, feet passing again, body leaning slightly the other way.
+Row 1, column 5: striking, right gauntlet drawn back and up beside the helm.
+Row 1, column 6: striking, right gauntlet thrust straight at the camera, large in the front of the picture.
+Row 2, column 1: striking, arm coming back down after the blow.
+Row 2, column 2: hurt, knocked back, chest plate dented, helm jerked to one side, a spray of orange sparks.
+Row 2, column 3: falling, knees buckling, the glow in the visor flickering.
+Row 2, column 4: falling, coming apart, helm and one arm dropping away, still on the same baseline.
+Row 2, column 5: a low loose heap of armour pieces on the baseline, the glow nearly gone.
+Row 2, column 6: the same heap, cold and dark, no glow at all.
+
+Style: it must look like a low-polygon 3D model from an early 1990s arcade machine, flat shaded. Every surface is
+built from large flat facets, and each facet is one single flat colour with hard straight edges. No smooth
+gradients, no textures, no outlines, no pixel dithering, no fine detail. Lit from above and in front. Colours: cold
+blue-grey iron in about five flat tones from near black to pale steel, and the one hot orange-yellow for the glow.
+No other colours. No magenta or pink anywhere on the figure.
+
+If the grid drifts, redraw it with all twelve cells the same size and the feet on one line.
+
+=== PROMPT 2: The weapon in the player's hands ===
+Save as: th_weapon.png
+
+Create one sprite sheet for an original first-person arcade game set in a buried iron foundry. Each cell shows the
+player's own weapon as the player sees it, held out in front at the bottom of the screen and pointing away into the
+picture. The game lays one cell at a time over the bottom middle of the screen.
+
+The weapon: a RIVET DRIVER, a heavy two-handed foundry tool turned into a weapon. A thick square barrel block with
+a short round muzzle, a ribbed heat shield on top, a blocky body, and the tops of two gauntleted iron hands gripping
+it from below, one each side. It is a made-up design: do not copy any weapon from an existing game or film.
+
+Layout rules, these matter most:
+- Image exactly 1536 x 1024. A strict grid of 3 columns by 2 rows. Every cell is 512 wide by 512 tall.
+- One weapon per cell, centred left to right, seen from directly behind and slightly above, pointing straight away
+  from the camera so the muzzle is at the top of the shape and the hands are at the bottom.
+- The weapon and hands run off the BOTTOM edge of the cell, as if cut off by the bottom of the screen. Nothing may
+  cross the left, right or top edges. Leave at least 40 pixels of plain magenta at the left, right and top.
+- The same weapon at the same size in every cell. In the resting cells the muzzle tip is about 150 pixels below the
+  top of the cell.
+- Background flat pure magenta #FF00FF everywhere, with no shading, gradient, shadow, glow halo, muzzle flash,
+  smoke, grid lines, borders, labels or text. The game adds its own muzzle flash.
+
+The six cells, in reading order:
+Row 1, column 1: at rest.
+Row 1, column 2: just fired, the whole weapon kicked back towards the camera and slightly up, a little larger.
+Row 1, column 3: settling, halfway back to rest.
+Row 2, column 1: the same weapon at rest but running hot: the barrel block and heat shield glow orange-yellow.
+Row 2, column 2: hot and just fired, kicked back as in row 1 column 2.
+Row 2, column 3: hot and settling, as in row 1 column 3.
+
+Style: it must look like a low-polygon 3D model from an early 1990s arcade machine, flat shaded. Every surface is
+built from large flat facets, and each facet is one single flat colour with hard straight edges. No smooth
+gradients, no textures, no outlines, no pixel dithering, no fine detail. Lit from above. Colours: cold blue-grey
+iron in about five flat tones from near black to pale steel, dark brown-black for the hands, and one hot
+orange-yellow used only for the hot barrel in row 2. No magenta or pink anywhere on the weapon.
+
+If the grid drifts, redraw it with all six cells the same size and the weapon the same size in each.
+
+=== PROMPT 3: The mould and the things on the floor ===
+Save as: th_things.png
+
+Create one sprite sheet for an original first-person arcade game set in a buried iron foundry. The game shows each
+cell as a flat picture standing upright on the floor of a 3D hall, seen from the front at eye level.
+
+Layout rules, these matter most:
+- Image exactly 1536 x 1024. A strict grid of 4 columns by 2 rows. Every cell is 384 wide by 512 tall.
+- One object per cell, centred left to right. Nothing may cross a cell edge. Leave at least 16 pixels of plain
+  magenta between the object and every edge of its cell.
+- Every object stands on the same baseline, 24 pixels above the bottom edge of its cell, except the two torch
+  cells, where the torch is centred in the cell.
+- Straight-on front view, eye level, in every cell.
+- Background flat pure magenta #FF00FF everywhere, with no shading, gradient, floor, shadow, glow halo, grid lines,
+  borders, labels, numbers or text.
+
+The eight cells, in reading order:
+Row 1, column 1: THE MOULD. A squat iron casting mould as tall as a person, about 440 pixels high and 330 wide: a
+heavy two-part block bound with iron bands, standing on four stubby feet, with a round opening in its front the
+shape of a helmet and shoulders. Inside the opening is white-hot molten metal, glowing orange-yellow.
+Row 1, column 2: the same mould at the same size, pouring: the glow brighter and molten metal running down from
+the opening over its front.
+Row 1, column 3: the same mould at the same size, broken: split down the middle, the two halves fallen apart,
+dark and cold, a little cooling orange metal pooled between them.
+Row 1, column 4: A KEY. A large heavy iron key standing upright on its tip, about 300 pixels high, with a square
+bow and two thick teeth, in warm brass-yellow tones so it stands out.
+Row 2, column 1: FOOD. A round loaf of dark bread and a metal flask side by side on a small tin plate, about 230
+pixels high.
+Row 2, column 2: RIVETS. A small open iron box full of heavy rivets with round heads, about 230 pixels high.
+Row 2, column 3: A WALL TORCH. An iron bracket holding a burning torch, flame leaning slightly left, about 380
+pixels high, centred in the cell.
+Row 2, column 4: the same wall torch at the same size, flame leaning slightly right and a little taller.
+
+All of these are made-up designs: do not copy objects from an existing game or film.
+
+Style: every object must look like a low-polygon 3D model from an early 1990s arcade machine, flat shaded. Every
+surface is built from large flat facets, and each facet is one single flat colour with hard straight edges. No
+smooth gradients, no textures, no outlines, no pixel dithering, no fine detail. Lit from above and in front.
+Colours: cold blue-grey iron in about five flat tones, hot orange-yellow for molten metal and flame, brass-yellow
+for the key, dull brown for the bread. No magenta or pink anywhere on an object.
+
+If the grid drifts, redraw it with all eight cells the same size and the objects on one line.
+
+THRASHOLD. Image prompts for the rest of the art, written 26 Dec 2026 (evening), for the same chat as the first
+three sheets. Three more sheets: the bellman, the small things (the cinder and the bolt), and the Founder.
+
+=== PROMPT 4: The bellman, who rings a bolt at you ===
+Save as: th_bellman.png
+
+Create one more sprite sheet for the same game and in exactly the same style as the HUSK sheet earlier in this
+chat: an original first-person arcade game set in a buried iron foundry. The game shows each cell as a flat picture
+standing upright in a 3D hall, always seen from the front, so every cell must show the same figure at the same size
+from the same straight-on front view.
+
+The figure: a BELLMAN. Tall and thin where the husk is broad. Its head is a great iron bell, mouth downward, resting
+on narrow shoulders, with a hot orange-yellow glow showing under the rim of the bell and nothing else inside. A long
+straight coat of narrow overlapping iron plates hangs from the shoulders to the ground and hides the legs. Long thin
+iron arms. The right hand holds a short iron striker, a small hammer, with which it rings its own bell head. No
+face, no eyes, no skin, no flesh, no blood. It is a made-up design: do not copy any character from an existing game,
+film or comic.
+
+Layout rules, these matter most:
+- Image exactly 1536 x 1024. A strict grid of 6 columns by 2 rows. Every cell is 256 wide by 512 tall.
+- One figure per cell, centred left to right. Nothing may cross a cell edge. Leave at least 12 pixels of plain
+  magenta between the figure and every edge of its cell.
+- The same figure in every cell: same size, same plates, same colours. Standing height about 450 pixels.
+- The hem of the coat rests on the same baseline in every cell, 24 pixels above the bottom edge of the cell.
+- Straight-on front view in every cell, as if it is coming directly towards the camera. No side views, no
+  three-quarter views, no turning.
+- Background flat pure magenta #FF00FF everywhere, with no shading, gradient, floor, shadow, glow halo, grid lines,
+  borders, labels, numbers or text.
+
+The twelve cells, in reading order:
+Row 1, column 1: gliding forward, the whole body leaning a little to its left.
+Row 1, column 2: gliding forward, upright.
+Row 1, column 3: gliding forward, leaning a little to its right.
+Row 1, column 4: gliding forward, upright, arms a little away from the body.
+Row 1, column 5: ringing, the striker drawn back and raised beside the bell.
+Row 1, column 6: ringing, the striker hitting the bell, the bell tilted, the glow under the rim bright, a few
+  orange sparks at the strike.
+Row 2, column 1: after the ring, the arm coming back down.
+Row 2, column 2: hurt, knocked back, the bell jerked to one side and dented, a spray of orange sparks.
+Row 2, column 3: falling, the coat buckling, the glow under the bell flickering.
+Row 2, column 4: falling, coming apart, the bell and one arm dropping away, still on the same baseline.
+Row 2, column 5: a low loose heap of plates on the baseline with the bell lying on its side, the glow nearly gone.
+Row 2, column 6: the same heap, cold and dark, no glow at all.
+
+Style: it must look like a low-polygon 3D model from an early 1990s arcade machine, flat shaded. Every surface is
+built from large flat facets, and each facet is one single flat colour with hard straight edges. No smooth
+gradients, no textures, no outlines, no pixel dithering, no fine detail. Lit from above and in front. Colours: cold
+blue-grey iron in about five flat tones from near black to pale steel, a dull brass tone on the bell only, and the
+one hot orange-yellow for the glow. No other colours. No magenta or pink anywhere on the figure.
+
+If the grid drifts, redraw it with all twelve cells the same size and the hems on one line.
+
+=== PROMPT 5: The small things, the cinder and the bolt ===
+Save as: th_small.png
+
+Create one more sprite sheet for the same game and in exactly the same style as the sheets earlier in this chat: an
+original first-person arcade game set in a buried iron foundry. The game shows each cell as a flat picture standing
+upright in a 3D hall, always seen from the front.
+
+Two things are on this sheet.
+
+The CINDER: a small quick creature, a lump of cracked furnace slag about the size of a large dog, low and wide, on
+four short iron spike legs. Dark iron-grey crust, with a hot orange-yellow glow in its cracks. No eyes, no face, no
+mouth. It is a made-up design.
+
+The BOLT: the ring of a struck bell made solid: one thick hoop of hot orange-yellow light, built of flat facets,
+seen exactly face on like a letter O, with four small sparks around it.
+
+Layout rules, these matter most:
+- Image exactly 1536 x 1024. A strict grid of 4 columns by 2 rows. Every cell is 384 wide by 512 tall.
+- One thing per cell, centred left to right. Nothing may cross a cell edge. Leave at least 20 pixels of plain
+  magenta between the thing and every edge of its cell.
+- The cinder is the same size and colours in every cell it appears in: about 300 pixels wide and 210 pixels tall,
+  seen straight from the front, its feet on a baseline 40 pixels above the bottom edge of the cell.
+- Background flat pure magenta #FF00FF everywhere, with no shading, gradient, floor, shadow, glow halo, grid lines,
+  borders, labels, numbers or text.
+
+The eight cells, in reading order:
+Row 1, column 1: the cinder scuttling, front left leg forward.
+Row 1, column 2: the cinder scuttling, body at its lowest.
+Row 1, column 3: the cinder scuttling, front right leg forward.
+Row 1, column 4: the cinder scuttling, body at its highest.
+Row 2, column 1: the cinder swollen and about to burst: the same creature a little larger and rounder, the cracks
+  wide and bright.
+Row 2, column 2: the burst: a star of flat orange and yellow shards flying outward from the middle of the cell,
+  about 330 pixels across, with no creature left.
+Row 2, column 3: after the burst: scattered dark slag fragments and a few embers, low and wide on the baseline.
+Row 2, column 4: the bolt, about 260 pixels across, in the middle of the cell (not on the baseline).
+
+Style: it must look like low-polygon 3D models from an early 1990s arcade machine, flat shaded. Every surface is
+built from large flat facets, and each facet is one single flat colour with hard straight edges. No smooth
+gradients, no textures, no outlines, no pixel dithering, no fine detail. Lit from above and in front. Colours: cold
+blue-grey iron in about five flat tones from near black to pale steel, and the hot orange-yellow for the glow, the
+burst and the bolt. No other colours. No magenta or pink anywhere on the things.
+
+If the grid drifts, redraw it with all eight cells the same size.
+
+=== PROMPT 6: The Founder, master of the foundry ===
+Save as: th_founder.png
+
+Create one more sprite sheet for the same game and in exactly the same style as the HUSK sheet earlier in this
+chat: an original first-person arcade game set in a buried iron foundry. The game shows each cell as a flat picture
+standing upright in a 3D hall, always seen from the front, so every cell must show the same figure at the same size
+from the same straight-on front view.
+
+The figure: the FOUNDER, master of the foundry and the last thing in the game. A huge, squat, immensely broad suit
+of plate armour that walks by itself, about twice as wide as the husk. In the middle of its chest is a round furnace
+door: closed, it is a dark iron door with a glowing seam round it. Its helm is a tall chimney stack with one narrow
+visor slit, a hot orange-yellow glow inside the slit. Enormous gauntlets. In its right hand it carries a long-handled
+founder's hammer with a square iron head. Nobody is inside it. No face, no eyes, no skin, no flesh, no blood. It is
+a made-up design: do not copy any armour or character from an existing game, film or comic.
+
+Layout rules, these matter most:
+- Image exactly 1536 x 1024. A strict grid of 4 columns by 2 rows. Every cell is 384 wide by 512 tall.
+- One figure per cell, centred left to right. Nothing may cross a cell edge, the hammer included. Leave at least
+  12 pixels of plain magenta between the figure and every edge of its cell.
+- The same figure in every cell: same size, same armour, same colours. Standing height about 440 pixels to the top
+  of the chimney helm, about 330 pixels wide.
+- The soles of the feet rest on the same baseline in every cell, 24 pixels above the bottom edge of the cell.
+- Straight-on front view in every cell, as if it is walking directly towards the camera. No side views, no
+  three-quarter views, no turning.
+- Background flat pure magenta #FF00FF everywhere, with no shading, gradient, floor, shadow, glow halo, grid lines,
+  borders, labels, numbers or text.
+
+The eight cells, in reading order:
+Row 1, column 1: walking, left foot forward, the hammer held low at its right side.
+Row 1, column 2: walking, right foot forward, the hammer held low at its right side.
+Row 1, column 3: striking, the hammer raised high above the helm in both hands (keep the hammer inside the cell).
+Row 1, column 4: striking, the hammer brought down towards the camera, its square head large in the front of the
+  picture.
+Row 2, column 1: pouring, standing with feet apart and arms spread, the furnace door in its chest swung open and the
+  round opening full of molten orange-yellow.
+Row 2, column 2: hurt, recoiling, the chest plate cracked, a spray of orange sparks.
+Row 2, column 3: falling, down on its knees, the hammer dropped beside it, the glow dimming.
+Row 2, column 4: a great heap of armour on the baseline with the chimney helm on top and the hammer lying across
+  it, cold and dark, no glow at all.
+
+Style: it must look like a low-polygon 3D model from an early 1990s arcade machine, flat shaded. Every surface is
+built from large flat facets, and each facet is one single flat colour with hard straight edges. No smooth
+gradients, no textures, no outlines, no pixel dithering, no fine detail. Lit from above and in front. Colours: cold
+blue-grey iron in about five flat tones from near black to pale steel, and the one hot orange-yellow for the glow.
+No other colours. No magenta or pink anywhere on the figure.
+
+If the grid drifts, redraw it with all eight cells the same size and the feet on one line.
